@@ -1,4 +1,3 @@
-<?php require_once dirname(__DIR__) . "/entity/type_plat_enum.php"; ?>
 <!DOCTYPE html>
 <html lang="fr">
 
